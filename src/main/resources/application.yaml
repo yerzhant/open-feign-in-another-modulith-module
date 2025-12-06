@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: demo
+  cloud:
+    openfeign:
+      client:
+        config:
+          abc:
+            url: http://localhost
